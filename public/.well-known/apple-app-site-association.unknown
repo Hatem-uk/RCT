@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appID": "ZAK235JGWC.com.rct.ap",  
+        "paths": [ "/details/*" ]  
+      }
+    ]
+  }
+}

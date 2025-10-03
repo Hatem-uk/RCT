@@ -1,0 +1,115 @@
+@extends('layouts.app')
+
+@section('content')
+<div class="container">
+    <div class="searchbar mt-0 mb-4">
+        <div class="row">
+            <div class="col-md-6">
+                <form>
+                    <div class="input-group">
+                        <input
+                            id="indexSearch"
+                            type="text"
+                            name="search"
+                            placeholder="بحث"
+                            value="{{ $search ?? '' }}"
+                            class="form-control"
+                            autocomplete="off"
+                        />
+                        <div class="input-group-append">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="icon ion-md-search"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="col-md-6 text-right">
+                 <a
+                    href="{{ route('all-terms.create') }}"
+                    class="btn btn-primary"
+                >
+                    <i class="icon ion-md-add"></i> إنشاء شرط جديد
+                </a>
+             </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <div style="display: flex; justify-content: space-between;">
+                <h4 class="card-title">قائمة الشروط العامة</h4>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-borderless table-hover">
+                    <thead>
+                        <tr>
+                            <th class="text-left">الشروط</th>
+                            <th class="text-center">الإجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @forelse($allTerms as $terms)
+                        <tr>
+                            <td>{{ $terms->terms ?? '-' }}</td>
+                            <td class="text-center" style="width: 134px;">
+                                <div
+                                    role="group"
+                                    aria-label="Row Actions"
+                                    class="btn-group"
+                                >
+                                     <a
+                                        href="{{ route('all-terms.show', $terms) }}"
+                                    >
+                                        <button
+                                            type="button"
+                                            class="btn btn-info btn-sm"
+                                        >
+                                            <i class="icon ion-md-eye"></i>
+                                        </button>
+                                    </a>
+                                     <a
+                                        href="{{ route('all-terms.edit', $terms) }}"
+                                    >
+                                        <button
+                                            type="button"
+                                            class="btn btn-warning btn-sm mb-1"
+                                        >
+                                            <i class="icon ion-md-create"></i>
+                                        </button>
+                                    </a>
+
+                                     <form
+                                        action="{{ route('all-terms.destroy', $terms) }}"
+                                        method="POST"
+                                        onsubmit="return confirm('هل أنت متأكد؟')"
+                                    >
+                                        @csrf @method('DELETE')
+                                        <button
+                                            type="submit"
+                                            class="btn btn-danger btn-sm"
+                                        >
+                                            <i class="icon ion-md-trash"></i>
+                                        </button>
+                                    </form>
+                                 </div>
+                            </td>
+                        </tr>
+                        @empty
+                        <tr>
+                            <td colspan="2">لا توجد عناصر</td>
+                        </tr>
+                        @endforelse
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">{!! $allTerms->render() !!}</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+@endsection

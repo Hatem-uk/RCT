@@ -1,0 +1,695 @@
+body {
+    direction: rtl;
+    /* For Arabic content */
+    background-color: #fff;
+    /* White background */
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+.nav-link {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 24.24px;
+    text-align: left;
+    text-decoration: none;
+    transition: color 0.3s;
+    color: #DCD8D8;
+
+}
+
+.nav-link :active {
+    color: #20262F;
+}
+
+.content1 {
+    margin-top: 80px !important;  /* Reduced from 100px */
+   margin-bottom: 20px !important;  /* Reduced from 100px */
+
+}
+
+.content1 h2 {
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 54.55px;
+    letter-spacing: 1px;
+    text-align: right;
+
+}
+
+
+.logorct img {
+    width: 100px;
+    height: 100px;
+}
+
+header {
+    padding: 20px 0;
+}
+
+.navbar-nav {
+    gap: 20px;
+    /* Default gap for smaller screens */
+}
+
+.content-color {
+    color: #849AAF;
+}
+.play {
+  background-image: url('/assets/play.jpg');
+  width: 180px; /* Adjust as needed */
+  height: 50px; /* Adjust as needed */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.apple {
+  margin-right: 30px;
+  background-image: url('/assets/apple.jpg');
+  width: 180px; /* Adjust as needed */
+  height: 50px; /* Adjust as needed */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.appIcon a {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.section-custom {
+  margin-top: 0px;
+  padding: 0px;
+}
+
+.section2 {
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 60px;
+    font-weight: bold;
+    line-height: 81.71px;
+    text-align: right;
+    color: #000000;
+
+
+}
+
+.section2H {
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 19.92px;
+    text-align: left;
+    color: #5E6282;
+}
+
+.section2p {
+
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+    text-align: right;
+
+
+}
+
+.section2D {
+    width: 508px;
+    height: 120px;
+    top: 1567px;
+    left: 914px;
+    gap: 30px;
+    opacity: 0px;
+
+}
+
+.image-list {
+    width: 508px;
+    height: 120px;
+    top: 1567px;
+    left: 914px;
+    gap: 30px;
+    opacity: 0px;
+
+}
+
+.image-list ul {
+    list-style-type: none;
+    /* Remove default bullets */
+    padding-left: 0;
+}
+
+.image-list ul li {
+    margin-bottom: 10px;
+    /* Space between list items */
+}
+
+.image-list ul li img {
+    width: 47px;
+    height: 48px;
+    left: 461px;
+    gap: 0px;
+    border-radius: 13px 0px 0px 0px;
+    opacity: 0px;
+
+}
+
+.section3H {
+
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 54.47px;
+    text-align: right;
+    color: #000000;
+    margin-bottom: 100px;
+
+}
+
+
+
+
+.imageText {
+    margin: 30px;
+    margin-left: 100px;
+    width: 370px;
+    height: 122px;
+    top: 4626px;
+    left: 1052px;
+    gap: 0px;
+    border-radius: 10px 0px 0px 0px;
+    opacity: 0px;
+
+}
+
+.row1 {
+    margin-bottom: 250px;
+}
+
+/*  */
+.custom-text {
+    width: 333.75px;
+    height: 35px;
+    top: 4502px;
+    left: 108.99px;
+    gap: 0px;
+    opacity: 0px;
+
+    color: #1967D2;
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 30px;
+    text-align: center;
+
+}
+
+.partners h1 {
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 68.09px;
+    color: #34A853;
+}
+
+.partners h2 {
+
+
+
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 44px;
+    letter-spacing: 0.02em;
+    text-align: center;
+
+    color: #515151;
+
+
+}
+
+.partnersImage {
+    width: 189px;
+    height: 186px;
+    top: 5093px;
+    left: 855px;
+    gap: 0px;
+    opacity: 0px;
+
+}
+
+/* Modal content styles */
+.modal-content {
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+    background-color: #f9f9f9;
+    border: none;
+}
+
+.modal-header {
+    background-color: #1967D2;
+    color: white;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.modal-title {
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.btn-close {
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    color: white;
+}
+
+.modal-body {
+    padding: 30px;
+    text-align: center;
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    background-color: #fff;
+}
+
+.modal-text {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.modal-btn {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 16px;
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.modal-btn i {
+    margin-right: 8px;
+}
+
+.modal-btn:hover {
+    background-color: #155a9b;
+    /* Darker shade for WhatsApp and phone buttons */
+}
+
+.btn-success {
+    background-color: #25D366;
+    border: none;
+}
+
+.btn-primary {
+    background-color: #1967D2;
+    border: none;
+}
+
+.modal-footer {
+    border-top: none;
+    justify-content: center;
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+.close-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+   font-family: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    border-radius: 8px;
+}
+
+.footer-heading {
+    font-size: 1.1rem;
+    color: #ebebeb;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.footer a span {
+    color: #ebebeb;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover span {
+    color: #3fa0a1;
+}
+
+.social-icons a {
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #3fa0a1;
+}
+
+footer {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+* {
+    overflow-wrap: break-word;
+    /* Ensures long words wrap */
+    overflow-wrap: break-word;
+    /* Ensures heading text wraps */
+
+}
+
+/* General Styles */
+.sectionIM {
+    padding: 2rem 0;
+    /* Adjust padding as needed */
+}
+
+.section3H {
+    font-size: 2rem;
+    /* Adjust font size as needed */
+    margin-bottom: 2rem;
+}
+
+.custom-block {
+    padding-top: 1rem;
+    border-radius: 0.5rem;
+    /* Optional: rounded corners */
+}
+
+.custom-text {
+    font-size: 1rem;
+    /* Adjust font size as needed */
+}
+
+
+
+.partnersImage {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Media query for small screens */
+@media (max-width: 800px) {
+    img {
+
+        width: 200px;
+    }
+
+    * {
+        margin: 0px;
+        padding: 0px;
+    }
+
+    .image-list {
+        margin-bottom: 650px;
+    }
+
+    .section-custom {
+        margin: 0px;
+        padding: 0px;
+    }
+    .apple{
+      margin-right: 15px;
+margin-top: 20px;
+    }
+
+}
+
+
+/* Media query for large screens and above */
+@media (min-width: 992px) {
+    .section-custom {
+        /* margin-bottom: 250px; */
+    }
+
+    .navbar-nav {
+        gap: 100px;
+        /* Larger gap for lg and above */
+    }
+
+    .appIcon {
+        margin-top: 150px;
+
+
+    }
+
+}
+.logorct img{
+    width: 150px !important;
+    height: 50px;
+    border-radius: 5px;
+
+}
+/***********section one start********** */
+#1 {
+    padding: 2rem 0;
+}
+
+.content1 h2 {
+    font-size: 1.5rem;
+    line-height: 1.6;
+}
+
+
+
+
+.image1orct img {
+    max-width: 100%;
+    height: 550px;
+}
+
+/**********section 1 end***** */
+/**********section 2 start***** */
+
+.section-custom {
+    padding: 2rem 0;
+}
+.section-custom ul li{
+   height: auto;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+
+
+}
+
+
+.section-custom ul li img {
+
+    margin-left: 1rem;
+
+}
+.section2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.grid-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    /* Space between items */
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+}
+
+.section2H {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #444;
+}
+
+.section2p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-top: 0.5rem;
+    color: #666;
+}
+
+.section2img {
+
+    width: 100%;
+    height: auto;
+}
+
+/* Responsive grid for smaller screens */
+@media (max-width: 768px) {
+    .grid-list {
+        grid-template-columns: 1fr;
+    }
+        .section2img {
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+            display: block;
+            margin: 0 auto;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+}
+
+
+
+/**********section 2 end***** */
+/**********section 3 start***** */
+.custom-block {
+   width: 98% !important;
+    margin-top: 1rem;
+}
+.section3{
+   margin-top: 30px;
+}
+.section3 .steps img{
+   width: 90%;
+   display: block;
+   margin: auto;
+}
+.custom-text {
+   width: 100%;
+   height: auto;
+   padding: 10px 0;
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    line-height: 1.5;
+
+
+}
+
+.section3H {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .section3H {
+        font-size: 1.5rem;
+    }
+
+    .custom-text {
+        font-size: 0.9rem;
+    }
+}
+/**********section 3 end***** */
+/**********section 4 start ***** */
+.section-custom {
+    padding: 2rem 0;
+
+}
+
+.partners h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.partners h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+}
+
+/* .partnersImage {
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+} */
+
+
+
+
+@media (max-width: 768px) {
+    .partners h1 {
+        font-size: 1.75rem;
+    }
+
+    .partners h2 {
+        font-size: 1.25rem;
+    }
+
+    .partnersImage {
+        margin-bottom: 1rem;
+    }
+}
+/**********section 4 end***** */
+
+
+/* Footer styles */
+
+.footer {
+    background-color: #1f2630;
+    color: #ebebeb;
+}
+
+.footer-heading {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ebebeb;
+    text-transform: uppercase;
+}
+
+.social-icons a {
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #00d084;
+}
+/* .partnersImage {
+   max-width: 100%;
+   height: 200px;
+} */
+#partnersCarousel .carousel-inner {
+   height: 300px;
+}
+#partnersCarousel .carousel-item{
+   height: 100%;
+   background-size: cover;
+   background-position: center center;
+   background-repeat: no-repeat;
+}
+#partnersCarousel .carousel-item img {
+   width: 100%;
+   height: 100%;
+   object-fit:fill;
+}
+
+@media (max-width: 992px) {
+   .partnersImage {
+       height: 350px;
+   }
+}
+@media (max-width: 768px) {
+   .partnersImage {
+       height: 300px;
+   }
+}
+@media (max-width: 576px) {
+   .partnersImage {
+       height: 250px;
+   }
+}
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .footer-heading {
+        font-size: 0.9rem;
+    }
+
+    .social-icons a {
+        font-size: 1.25rem;
+    }
+}

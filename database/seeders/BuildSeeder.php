@@ -1,0 +1,19 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\Build;
+use Illuminate\Database\Seeder;
+
+class BuildSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        Build::factory()
+            ->count(5)
+            ->create();
+    }
+}
